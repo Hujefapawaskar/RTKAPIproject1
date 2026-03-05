@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+  color: #f3f4f6;
+  background-color: #030712;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  ::selection {
+    background-color: rgb(117, 89, 36);
+    color: #f3f4f6;
+  }
+}
+
+#root {
+  min-height: 100vh;
+}
